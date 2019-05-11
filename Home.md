@@ -4,4 +4,4 @@ Aquí podrás encontrar ayuda y sugerencias para que puedas trabajar en el proye
 
 Así que se parte de este desastre.
 
-![](https://i.imgur.com/yjztoWO.jpg?1)
+![desastre](https://i.imgur.com/yjztoWO.jpg?1)
