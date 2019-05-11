@@ -20,9 +20,11 @@ En muchas ocasiones necesitamos una etiqueta con una fuente, borde o algo muy es
 
 ### Objetos que cambian
 
-Separalos de los que no cambian.
+Separalos de los que no cambian. 
 
 ![](https://i.imgur.com/t8NoNqB.png)
+
+**Nota:** Estos objetos suelen ser atributos de la clases de la que son parte.
 
 ### Agregar elementos a la pantalla
 Realiza este paso después de inicializar objetos y sus configuraciones. 
