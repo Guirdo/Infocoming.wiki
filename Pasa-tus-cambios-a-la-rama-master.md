@@ -1,0 +1,19 @@
+Después de tanto escribir código y correcciones para que quedara perfecto, te sientes satisfecho con ello y quieres compartirlo con los demás. Haz lo siguiente:
+
+# Fusionar tu rama con la principal
+
+1. Haz un ultimo commit en tu rama, para que puedas pasarte a la rama master sin problemas.
+
+2. Pasate a la rama master.
+
+`git checkout master`
+
+3. Fusiona tu rama con la rama master.
+
+`git merge <tu_rama>`
+
+4. Es posible que surja algún conflicto. En el código deberás resolverlos, dejar el código correcto.
+
+5. Realiza un commit, donde explicaras lo que hiciste.
+
+`git commit -m "Fusionando mi rama con la principal (Ejemplo de mensaje)"`
