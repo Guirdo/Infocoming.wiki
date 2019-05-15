@@ -4,7 +4,7 @@ Después de tanto escribir código y correcciones para que quedara perfecto, te 
 
 1. Haz un ultimo commit en tu rama, para que puedas pasarte a la rama master sin problemas.
 
-2. Pasate a la rama master.
+2. Pasate a la rama master. (Antes de esto, asegurate de hacer un `git pull` en esta rama)
 
 `git checkout master`
 
