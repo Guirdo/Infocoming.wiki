@@ -4,7 +4,7 @@ Después de tanto escribir código y correcciones para que quedara perfecto, te 
 
 1. Haz un ultimo commit en tu rama, para que puedas pasarte a la rama master sin problemas.
 
-2. Pasate a la rama master. (Antes de esto, asegurate de hacer un `git pull` en esta rama)
+2. Pasate a la rama master.
 
 `git checkout master`
 
@@ -12,7 +12,7 @@ Después de tanto escribir código y correcciones para que quedara perfecto, te 
 
 `git merge <tu_rama>`
 
-4. Es posible que surja algún conflicto, te daras cuenta de ellos cuando te aparezca `(master|MERGING)`. En el código deberás resolverlos, dejar el código correcto. En el caso de que no haya conflictos y te aparezca solo `(master)`, salta al paso 6.
+4. Es posible que surja algún conflicto, te darás cuenta de ellos cuando te aparezca `(master|MERGING)`. En el código deberás resolverlos, dejar el código correcto. En el caso de que no haya conflictos y te aparezca solo `(master)`, salta al paso 6.
 
 5. Realiza un commit, donde explicaras lo que hiciste.
 
