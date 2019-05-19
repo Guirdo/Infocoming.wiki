@@ -19,4 +19,5 @@ Después de tanto escribir código y correcciones para que quedara perfecto, te 
 `git commit -m "Fusionando mi rama con la principal (Ejemplo de mensaje)"`
 
 6. Sube tus cambios al repositorio remoto.
+
 `git push`
