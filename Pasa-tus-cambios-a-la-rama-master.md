@@ -12,8 +12,11 @@ Después de tanto escribir código y correcciones para que quedara perfecto, te 
 
 `git merge <tu_rama>`
 
-4. Es posible que surja algún conflicto. En el código deberás resolverlos, dejar el código correcto.
+4. Es posible que surja algún conflicto, te daras cuenta de ellos cuando te aparezca `(master|MERGING)`. En el código deberás resolverlos, dejar el código correcto. En el caso de que no haya conflictos y te aparezca solo (master), salta al paso 6.
 
 5. Realiza un commit, donde explicaras lo que hiciste.
 
 `git commit -m "Fusionando mi rama con la principal (Ejemplo de mensaje)"`
+
+6. Sube tus cambios al repositorio remoto.
+`git push`
